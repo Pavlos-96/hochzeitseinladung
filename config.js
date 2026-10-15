@@ -18,7 +18,7 @@ window.WEDDING = {
   ],
   bookingNote: 'Bitte bucht eure Unterkunft direkt über den jeweiligen Link. Wählt eure Reisedaten und die Personenzahl aus und prüft Preis sowie Stornobedingungen. Eine Zusage zur Hochzeit reserviert kein Hotelzimmer.',
   /* Beispiel: https://formspree.io/f/abcdefgh – eure URL aus dem Formspree-Dashboard. Keine API-Schlüssel! */
-  formEndpoint: '',
+  formEndpoint: 'https://formspree.io/f/mkjokrro',
   contactEmail: '',
   privacyText: 'Wir verwenden eure Angaben zur Planung unserer Hochzeit. Die Übermittlung erfolgt über Formspree. Bitte schreibt keine sensiblen persönlichen Angaben in das Nachrichtenfeld.'
 };
