@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f2e9"><meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Unsere Hochzeit – alle Informationen zum Fest, zu Unterkünften und eurer Rückmeldung.">
+<title>Wir heiraten · Eine Einladung voller Liebe</title>
+<link rel="icon" href="assets/olive.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+<script defer src="config.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#einladung">Zum Inhalt</a>
+<header><a class="wordmark" href="#">Ein kleines Ja. Eine große Liebe.</a><nav aria-label="Hauptnavigation"><a href="#tag">Unser Tag</a><a href="#uebernachten">Übernachten</a><a class="nav-rsvp" href="#rueckmeldung">Seid ihr dabei? ↗</a></nav></header>
+<main>
+<section class="hero" id="einladung">
+<div class="hero-copy"><p class="eyebrow">WIR HEIRATEN · UND IHR GEHÖRT DAZU</p><h1><span id="name-one">[Vorname]</span><span class="amp">&</span><span id="name-two">[Vorname]</span></h1><p class="intro" id="intro"></p><a class="button" href="#rueckmeldung">Mit euch wird’s schön <span aria-hidden="true">↗</span></a><div class="date-line"><span id="date"></span><span class="dot" aria-hidden="true">✦</span><span id="place"></span></div></div>
+<div class="hero-art" aria-hidden="true"><div class="arch"><div class="arch-inner"></div><img class="branch branch-one" src="assets/olive.svg" alt=""><img class="branch branch-two" src="assets/olive.svg" alt=""><div class="art-type">Dort, wo Liebe<br>Wurzeln schlägt.</div><span class="art-small">UNSER FÜR IMMER BEGINNT.</span></div><span class="art-caption">Ein Fest. Ein Versprechen. Wir.</span></div>
+</section>
+<section class="love-note"><span class="tiny-olive" aria-hidden="true">✦</span><p id="note"></p><span class="handwritten">Wie schön, dass es euch gibt.</span></section>
+<section id="tag" class="section"><div class="section-heading"><div><p class="eyebrow">ZEIT FÜR DIE SCHÖNEN DINGE</p><h2>Ein Tag, der uns bleibt.</h2></div><p>Fürs Ja-Sagen. Fürs Zusammensein.<br>Für Erinnerungen, die Wurzeln schlagen.</p></div><div id="schedule" class="schedule"></div></section>
+<section id="uebernachten" class="section hotels-section"><div class="section-heading"><div><p class="eyebrow">BLEIBT DOCH NOCH EIN BISSCHEN</p><h2>Feiern. Ausschlafen.<br>Glücklich sein.</h2></div><p>Ein paar schöne Orte für eure Übernachtung.<br>Von uns für euch zusammengestellt.</p></div><div id="hotels" class="hotel-grid"></div><div class="booking"><span class="booking-number">i</span><div><h3>So bucht ihr eure Unterkunft</h3><p id="booking-note"></p><p class="small">Verfügbarkeit und Preise erfahrt ihr beim jeweiligen Anbieter.</p></div></div></section>
+<section id="rueckmeldung" class="section rsvp-section"><div class="rsvp-copy"><p class="eyebrow">EUER PLATZ AN UNSEREM TISCH</p><h2>Seid ihr<br><em>dabei?</em></h2><p>Wir hoffen sehr! Gebt uns bitte bis zum <strong id="deadline"></strong> Bescheid, ob und mit wie vielen Personen ihr kommt. Zählt euch selbst bitte mit.</p><p>Auch wenn ihr nicht dabei sein könnt, freuen wir uns über eine kurze Rückmeldung.</p><a id="contact" hidden>Eine Frage? Schreibt uns ↗</a></div><form id="rsvp-form" method="post"><h3>Ein kleines Ja von euch.</h3><label for="guest-name">Euer Name / eure Namen <span aria-hidden="true">*</span></label><input id="guest-name" name="name" autocomplete="name" placeholder="Vor- und Nachname(n)" maxlength="200" required>
+<fieldset><legend>Kommt ihr zur Hochzeit? *</legend><div class="radio-row"><label><input type="radio" name="attendance" value="Ja" required checked> Ja, sehr gerne!</label><label><input type="radio" name="attendance" value="Nein"> Leider nicht</label></div></fieldset>
+<div id="count-wrap"><label for="guests">Wie viele Personen kommen insgesamt? *</label><input id="guests" type="number" name="guests" min="1" max="50" step="1" value="1" required><p class="field-help">Inklusive dir und Kindern. Bitte alle Namen oben angeben.</p></div>
+<label for="message">Noch etwas, das ihr uns sagen möchtet? <span class="optional">optional</span></label><textarea id="message" name="message" rows="3" maxlength="2000" placeholder="Ein lieber Gruß oder eine Frage …"></textarea><div class="trap" aria-hidden="true"><label for="website">Nicht ausfüllen</label><input id="website" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+<p class="privacy" id="privacy"></p><button type="submit" class="button" id="submit">Rückmeldung senden <span aria-hidden="true">↗</span></button><p id="form-status" class="form-status" role="status" aria-live="polite"></p><noscript><p>Bitte aktiviert JavaScript, um die Inhalte und das Rückmeldeformular zu nutzen.</p></noscript></form></section>
+</main><footer><img src="assets/olive.svg" width="50" height="60" alt=""><p>Die schönsten Erinnerungen<br>machen wir zusammen.</p><span>MIT LIEBE · FÜR EUCH</span></footer>
+<template id="schedule-template"><article><p class="time"></p><h3></h3><p class="description"></p></article></template>
+<template id="hotel-template"><article class="hotel"><div class="hotel-art" aria-hidden="true"><span></span></div><div class="hotel-content"><p class="eyebrow"></p><h3></h3><p class="description"></p><a target="_blank" rel="noopener noreferrer">Unterkunft ansehen ↗</a><p class="pending" hidden>Unsere Empfehlung folgt in Kürze.</p></div></article></template>
+</body></html>
