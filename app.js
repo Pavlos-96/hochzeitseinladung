@@ -6,11 +6,15 @@ function safeUrl(value) { try { const url = new URL(value); return url.protocol 
 text('name-one', settings.names[0]); text('name-two', settings.names[1]);
 text('intro', settings.intro); text('note', settings.note); text('date', settings.dateLabel);
 text('place', settings.place); text('deadline', settings.deadline); text('booking-note', settings.bookingNote);
+$('deadline-wrap').hidden = !settings.deadline;
+$('date').hidden = !settings.dateLabel;
+$('date').nextElementSibling.hidden = !settings.dateLabel || !settings.place;
 text('privacy', settings.privacyText);
 document.title = `${settings.names.join(' & ')} · Wir heiraten`;
 for (const item of settings.schedule) {
   const card = $('schedule-template').content.cloneNode(true);
   card.querySelector('.time').textContent = item.time;
+  card.querySelector('.time').hidden = !item.time;
   card.querySelector('h3').textContent = item.title;
   card.querySelector('.description').textContent = item.text;
   $('schedule').append(card);
@@ -40,9 +44,10 @@ if (!configured) status('Die Rückmeldung wird bald freigeschaltet. Aktuell werd
 form.addEventListener('change', (event) => {
   if (event.target.name !== 'attendance') return;
   const attending = form.elements.attendance.value === 'Ja';
-  if (!attending) { previousCount = count.value || '1'; count.value = '0'; }
-  else count.value = previousCount;
-  count.min = attending ? '1' : '0'; count.required = attending; count.disabled = !attending;
+  if (attending) count.value = previousCount;
+  else previousCount = count.value || '1';
+  count.required = attending;
+  count.disabled = !attending;
   $('count-wrap').hidden = !attending;
 });
 form.addEventListener('submit', async (event) => {
