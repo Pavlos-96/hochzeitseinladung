@@ -4,7 +4,7 @@ Eine fertige, responsive Hochzeitseinladung in Olivgrün, Salbei und warmem Crem
 
 ## 1. Eure Inhalte eintragen
 
-Öffnet `config.js` in einem Texteditor. Das Hochzeitsdatum und die Rückmeldefrist sind leer und werden ausgeblendet. Prüft vor dem Versand den übernommenen Formspree-Endpunkt und ergänzt bei Bedarf Datum, Uhrzeiten und Rückmeldefrist. Dort stehen Namen, Datum, Ort, Rückmeldefrist, Texte, Tagesablauf, Hotelempfehlungen und Kontaktadresse. Alle Angaben in eckigen Klammern sind Platzhalter. Anführungszeichen bei Änderungen beibehalten; ein Apostroph in einem Text muss bei einfachen Anführungszeichen als `\'` geschrieben werden.
+Öffnet `config.js` in einem Texteditor. Das Hochzeitsdatum und die Rückmeldefrist sind leer und werden ausgeblendet. Prüft vor dem Versand den Eingang der Rückmeldungen in Formspree und ergänzt bei Bedarf Datum, Uhrzeiten und Rückmeldefrist. Dort stehen Namen, Datum, Ort, Rückmeldefrist, Texte, Tagesablauf, Hotelempfehlungen und Kontaktadresse. Alle Angaben in eckigen Klammern sind Platzhalter. Anführungszeichen bei Änderungen beibehalten; ein Apostroph in einem Text muss bei einfachen Anführungszeichen als `\'` geschrieben werden.
 
 Bei Hotels fügt ihr in `url: ''` den vollständigen HTTPS-Link ein, z. B. den direkten Booking-Link zur Unterkunft. Die drei Zimmerkategorien des Lime Hotel Faliraki sind bereits verlinkt. Ohne Link erscheint „Unsere Empfehlung folgt in Kürze“. Die Karten sind keine Buchungsmaschine: Die Gäste buchen selbst beim Anbieter.
 
@@ -14,17 +14,11 @@ Zur lokalen Ansicht `index.html` per Doppelklick öffnen. Für die echte Rückme
 
 ## 2. Rückmeldungen aktivieren – wichtig
 
-GitHub Pages stellt die Website bereit, speichert aber selbst keine Formulareingaben. Die Seite ist für Formspree vorbereitet. Ohne Einrichtung werden keine Daten gesendet und niemals eine erfolgreiche Übermittlung vorgetäuscht.
+Der Formspree-Endpunkt `https://formspree.io/f/mkjokrro` ist in `config.js` eingetragen. Beim Klick auf „Rückmeldung senden“ schickt `app.js` die Formulardaten per JavaScript (`fetch`, POST) direkt an Formspree. Die Bestätigung erscheint auf derselben Seite. Es ist keine zusätzliche Bibliothek nötig.
 
-1. Auf https://formspree.io ein Konto erstellen und die eigene E-Mail-Adresse bestätigen.
-2. Im Dashboard ein neues Formular anlegen, z. B. „Hochzeit Rückmeldungen“. Die gewünschte Empfängeradresse hinterlegen und die Einrichtung dort abschließen.
-3. Die Formular-URL kopieren, etwa `https://formspree.io/f/abcdefgh`.
-4. In `config.js` bei `formEndpoint: ''` diese URL zwischen die Anführungszeichen setzen. Keine privaten API-Schlüssel eintragen.
-5. Bei `contactEmail` eure Kontaktadresse ergänzen. Den Datenschutzhinweis in `privacyText` an eure tatsächliche Nutzung anpassen.
-6. Auf der veröffentlichten Seite eine eigene Testzusage und eine Testabsage senden. Eingang im Formspree-Dashboard und Benachrichtigungen prüfen. Der Übermittlungserfolg bestätigt die Annahme beim Dienst, nicht die Zustellung einer E-Mail.
-7. Spam-/Captcha-Einstellungen und Limits im Formspree-Dashboard prüfen. Wenn ein interaktives Captcha verlangt wird, muss die passende Integration ergänzt werden; Fehlermeldungen werden auf der Seite angezeigt. Es werden keine Zusagen bei euch eingehen, solange der Dienst nicht korrekt eingerichtet ist.
-
-Erfasst werden Name(n), Zu-/Absage, Personenzahl einschließlich der antwortenden Person. Bei Absagen wird die Zahl 0 gesendet. Zusagen sind keine Hotelreservierungen. Rückmeldungen stehen nicht öffentlich auf der Website. Es gibt keine automatische Zusammenführung mehrfacher Antworten, keine Änderungsfunktion und keine Live-Gästeliste: spätere Korrekturen direkt abstimmen und doppelte Einträge bei der Auswertung bereinigen. In Formspree könnt ihr eure Antworten einsehen und die Personenzahlen auswerten. Verfügbare Tariflimits vor dem Versand der Einladung prüfen.
+- **Zusage:** eigener Vorname, ein Pflichtfeld pro Begleitung und die automatisch berechnete Gesamtzahl.
+- **Absage:** eigener Vorname und Absage. Die übermittelte Personenzahl ist 0.
+- Die Rückmeldungen findet ihr im Formspree-Dashboard unter dem Formular mit der ID `mkjokrro`. Testet auf der veröffentlichten Seite eine Zusage und eine Absage und prüft dort den Eingang.
 
 ## 3. Auf GitHub hochladen und veröffentlichen
 

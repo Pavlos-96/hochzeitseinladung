@@ -1,11 +1,9 @@
 /* Nur hier eure Inhalte bearbeiten. Leere Links werden nicht als Buchungslinks angezeigt. */
 window.WEDDING = {
-  names: ['Pavlos', 'Natalie'],
+  names: ['Pavlos', 'Nathalie'],
   dateLabel: '',
   place: 'Rhodos',
   deadline: '',
-  intro: 'Ein Ja zu uns. Und ein Fest mit euch. Wir möchten unseren schönsten Tag mit den Menschen verbringen, die unser Leben besonders machen.',
-  note: 'Unter Olivenzweigen, mit offenen Herzen und unseren Lieblingsmenschen. Wir freuen uns auf einen Tag voller Leichtigkeit, langer Gespräche und ganz viel Liebe.',
   schedule: [
     {time: '', title: 'Trauung', text: 'Agios Apostolis'},
     {time: '', title: 'Feier', text: 'Kallithea Springs'}
