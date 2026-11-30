@@ -10,16 +10,16 @@
 </head>
 <body>
 <a class="skip" href="#einladung">Zum Inhalt</a>
-<header><a class="wordmark" href="#">Pavlos &amp; Nathalie</a><nav aria-label="Hauptnavigation"><a href="#tag">Unser Tag</a><a href="#uebernachten">Übernachten</a><a class="nav-rsvp" href="#rueckmeldung">Zu- oder absagen</a></nav></header>
 <main>
 <section class="hero" id="einladung">
-<div class="hero-copy"><p class="eyebrow">HOCHZEIT</p><h1><span id="name-one">Pavlos</span><span class="amp">&amp;</span><span id="name-two">Nathalie</span></h1><a class="button" href="#rueckmeldung">Zu- oder absagen <span aria-hidden="true">↗</span></a><div class="date-line"><span id="date"></span><span class="dot" aria-hidden="true">✦</span><span id="place"></span></div></div>
-<div class="hero-art" aria-hidden="true"><div class="arch"><div class="arch-inner"></div><img class="branch branch-one" src="assets/olive.svg" alt=""><img class="branch branch-two" src="assets/olive.svg" alt=""></div></div>
+<img class="olive" src="assets/olive.svg" alt="">
+<p class="eyebrow">Einladung zur Hochzeit</p>
+<h1><span id="name-one">Nathalie</span><small>und</small><span id="name-two">Pavlos</span></h1>
+<p class="date-line"><span id="date">30. Mai 2027</span> <span>·</span> <span id="place">Rhodos</span></p>
+<a class="button" href="#rueckmeldung">Zu- oder absagen</a>
 </section>
-
-<section id="tag" class="section"><div class="section-heading"><div><h2>Ablauf</h2></div></div><div id="schedule" class="schedule"></div></section>
-<section id="uebernachten" class="section hotels-section"><div class="section-heading"><div><h2>Lime Hotel Faliraki</h2></div><p>Zimmer für euren Aufenthalt auf Rhodos</p></div><div id="hotels" class="hotel-grid"></div><div class="booking"><span class="booking-number">i</span><div><h3>So bucht ihr eure Unterkunft</h3><p id="booking-note"></p><p class="small">Verfügbarkeit und Preise erfahrt ihr beim jeweiligen Anbieter.</p></div></div></section>
-<section id="rueckmeldung" class="section rsvp-section"><div class="rsvp-copy"><h2>Zu- oder absagen</h2><p>Gebt uns bitte Bescheid, ob ihr dabei seid. <span id="deadline-wrap" hidden>Antwortet bitte bis zum <strong id="deadline"></strong>.</span></p><a id="contact" hidden>Eine Frage? Schreibt uns ↗</a></div><form id="rsvp-form" method="post"><label for="guest-name">Dein Vorname <span aria-hidden="true">*</span></label><input id="guest-name" name="name" autocomplete="given-name" maxlength="200" required>
+<section id="rueckmeldung"><h2>Rückmeldung</h2>
+<p id="deadline-wrap">Bitte gebt uns bis zum <strong id="deadline">31. Januar 2027</strong> Bescheid, ob ihr dabei seid.</p><a id="contact" hidden>Schreibt uns</a><form id="rsvp-form" method="post"><label for="guest-name">Dein Vorname <span aria-hidden="true">*</span></label><input id="guest-name" name="name" autocomplete="given-name" maxlength="200" required>
 <fieldset><legend>Kommst du zur Hochzeit? *</legend><div class="radio-row"><label><input type="radio" name="attendance" value="Ja" required> Ja, ich komme</label><label><input type="radio" name="attendance" value="Nein"> Nein, ich kann nicht kommen</label></div></fieldset>
 <div id="count-wrap" hidden>
 <label for="companions">Wie viele Personen bringst du mit? *</label>
@@ -28,7 +28,10 @@
 </div>
 <div class="trap" aria-hidden="true"><label for="website">Nicht ausfüllen</label><input id="website" name="_gotcha" tabindex="-1" autocomplete="off"></div>
 <p class="privacy" id="privacy"></p><button type="submit" class="button" id="submit">Rückmeldung senden <span aria-hidden="true">↗</span></button><p id="form-status" class="form-status" role="status" aria-live="polite"></p><noscript><p>Bitte aktiviert JavaScript, um die Inhalte und das Rückmeldeformular zu nutzen.</p></noscript></form></section>
+<section id="tag"><h2>Unser Tag</h2><div id="schedule"></div></section>
+<section id="uebernachten"><h2>Lime Hotel Faliraki</h2><p id="booking-note"></p><div id="hotels"></div>
+<details><summary>Hotel auf der Karte anzeigen</summary><iframe title="Lime Hotel Faliraki" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3213.4462130031407!2d28.191595475783586!3d36.349969292949545!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x149565eae1fc3537%3A0x3fd3add3cbb3012b!2sLime%20Hotel%20Faliraki!5e0!3m2!1sde!2sde!4v1796075677397!5m2!1sde!2sde" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></details></section>
 </main>
-<template id="schedule-template"><article><p class="time"></p><h3></h3><p class="description"></p></article></template>
-<template id="hotel-template"><article class="hotel"><div class="hotel-art" aria-hidden="true"><span></span></div><div class="hotel-content"><p class="eyebrow"></p><h3></h3><p class="description"></p><a target="_blank" rel="noopener noreferrer">Zimmer buchen ↗</a><p class="pending" hidden>Unsere Empfehlung folgt in Kürze.</p></div></article></template>
+<template id="schedule-template"><article><p class="time"></p><h3></h3><p class="description"></p><details><summary>Karte anzeigen</summary><iframe loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></details></article></template>
+<template id="hotel-template"><article class="hotel"><h3></h3><a target="_blank" rel="noopener noreferrer">Buchen ↗</a><p class="pending" hidden>Buchungslink folgt.</p></article></template>
 </body></html>

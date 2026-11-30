@@ -17,13 +17,14 @@ for (const item of settings.schedule) {
   card.querySelector('.time').hidden = !item.time;
   card.querySelector('h3').textContent = item.title;
   card.querySelector('.description').textContent = item.text;
+  const map = card.querySelector('iframe');
+  map.title = item.text;
+  map.src = item.map;
   $('schedule').append(card);
 }
 for (const item of settings.hotels) {
   const card = $('hotel-template').content.cloneNode(true);
-  card.querySelector('.eyebrow').textContent = item.tag;
   card.querySelector('h3').textContent = item.name;
-  card.querySelector('.description').textContent = item.text;
   const url = safeUrl(item.url);
   if (url) card.querySelector('a').href = url;
   else { card.querySelector('a').hidden = true; card.querySelector('.pending').hidden = false; }
