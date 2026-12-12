@@ -13,8 +13,8 @@ window.WEDDING = {
     {name: 'Doppelzimmer', tag: 'Lime Hotel Faliraki', text: 'Δίκλινο δωμάτιο', url: 'https://wubook.net/nneb/pkd?ep=d1e5ceb9&epk=1a2e6985'},
     {name: 'Dreibettzimmer', tag: 'Lime Hotel Faliraki', text: 'Τρίκλινο δωμάτιο', url: 'https://wubook.net/nneb/pkd?ep=d1e5ceb9&epk=95b96ec5'}
   ],
-  bookingNote: 'Wir haben im Lime Hotel einige Zimmer für euch reserviert. Über unsere Buchungsseite könnt ihr bis zum 15. Januar 2027 buchen – maximal vom 27. Mai bis 1. Juni 2027 (bis zu vier Nächte).',
-  bookingExtra: 'Wer länger bleiben möchte, findet auf Booking.com oder anderen Buchungsseiten für das selbe Hotel auch gute Angebote.',
+  bookingNote: 'Wir haben im Lime Hotel einige Zimmer für euch reserviert. Über unsere Buchungsseite könnt ihr bis zum 15. Januar 2027 buchen – maximal vom 27. Mai bis 31. Mai 2027 (bis zu vier Nächte).',
+  bookingExtra: 'Wer länger bleiben möchte, findet auf Booking.com. bzw. der Hotelwebsite, etc. für das selbe Hotel auch gute Angebote.',
   /* Beispiel: https://formspree.io/f/abcdefgh – eure URL aus dem Formspree-Dashboard. Keine API-Schlüssel! */
   formEndpoint: 'https://formspree.io/f/mkjokrro',
   contactEmail: '',
