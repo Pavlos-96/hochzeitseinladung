@@ -5,7 +5,7 @@ const text = (id, value) => { $(id).textContent = value; };
 function safeUrl(value) { try { const url = new URL(value); return url.protocol === 'https:' ? url.href : ''; } catch { return ''; } }
 text('name-one', settings.names[0]); text('name-two', settings.names[1]);
 text('date', settings.dateLabel);
-text('place', settings.place); text('deadline', settings.deadline); text('booking-note', settings.bookingNote);
+text('place', settings.place); text('deadline', settings.deadline); text('booking-note', settings.bookingNote); text('booking-extra', settings.bookingExtra);
 $('deadline-wrap').hidden = !settings.deadline;
 $('date').hidden = !settings.dateLabel;
 $('date').nextElementSibling.hidden = !settings.dateLabel || !settings.place;
